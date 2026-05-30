@@ -1,0 +1,147 @@
+@charset "utf-8";
+
+:root {
+    --bg-color: #f9f9f7;
+    --main-green: #2d4f1e;
+    --text-color: #333;
+    --accent-gray: #e0e0e0;
+}
+
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", "Yu Mincho", "MS PMincho", serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+/* ナビゲーション */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(249, 249, 247, 0.9);
+    position: fixed;
+    width: 90%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--main-green);
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li { margin-left: 30px; }
+nav ul li a { text-decoration: none; color: var(--text-color); font-size: 0.9rem; }
+
+/* ヒーローセクション */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url(img/Image.jpg);
+    background-position: center;
+    color: white;
+}
+
+.hero h2 { font-size: 3rem; margin: 10px 0; }
+
+.btn-main {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: white;
+    color: var(--main-green);
+}
+
+/* 植物カード */
+.container { padding: 80px 5%; }
+.section-title { text-align: center; margin-bottom: 50px; font-size: 2rem; color: var(--main-green); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.plant-card {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.plant-card:hover { transform: translateY(-10px); }
+
+/* 共通の画像設定用クラスを作ると管理が楽になります */
+.img-placeholder1, .img-placeholder2, .img-placeholder3 {
+    height: 300px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    
+    /* ここが重要な修正ポイント！ */
+    background-size: cover;     /* 枠いっぱいに画像を広げて収める */
+    background-position: center; /* 画像の中央を表示 */
+    background-repeat: no-repeat; /* 画像を繰り返さない */
+}
+
+.img-placeholder1 {
+    background-image: url("img/Image (1).jpg");
+}
+
+.img-placeholder2 {
+    background-image: url("img/Image (2).jpg");    
+}
+
+.img-placeholder3 {
+     background-image: url("img/Image (3).jpg"); 
+}
+
+.btn-fav {
+    background: none;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.btn-fav.active { color: red; border-color: red; }
+
+/* アニメーション用 */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 1s forwards;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer  {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Greenery Lab | 暮らしに、呼吸を。</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Greenery Lab</div>
+            <ul>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="fade-in">Interior Plant Shop</span>
+                <h2 class="fade-in">暮らしに、呼吸を。</h2>
+                <p class="fade-in">あなたの空間に溶け込む、特別な一鉢を厳選しました。</p>
+                <a href="#collection" class="btn-main fade-in">View Collection</a>
+            </div>
+        </section>
+
+        <section id="collection" class="container">
+            <h3 class="section-title">New Arrivals</h3>
+            <div class="grid">
+                <div class="plant-card">
+                    <div class="img-placeholder1">Monstera</div>
+                    <h4>モンステラ・デリシオーサ</h4>
+                    <p>¥4,500</p>
+                    <button class="btn-fav" onclick="toggleFav(this)">❤</button>
+                </div>
+                <div class="plant-card">
+                    <div class="img-placeholder2">Ficus</div>
+                    <h4>フィカス・ウンベラータ</h4>
+                    <p>¥6,800</p>
+                    <button class="btn-fav" onclick="toggleFav(this)">❤</button>
+                </div>
+                <div class="plant-card">
+                    <div class="img-placeholder3">Pachira</div>
+                    <h4>パキラ・グラブラ</h4>
+                    <p>¥3,200</p>
+                    <button class="btn-fav" onclick="toggleFav(this)">❤</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container fade-in">
+                <div class="about-flex">
+                    <div class="about-image">
+                        <div class="img-about-placeholder"></div>
+                    </div>
+                    <div class="about-text">
+                        <span class="sub-label">Our Story</span>
+                        <h3>植物と、深く呼吸する場所。</h3>
+                        <p>Greenery Labは、都会の喧騒の中で忘れがちな「深呼吸」を、一鉢の植物を通じて取り戻してほしいという願いから始まりました。</p>
+                        <p>ただ植物を売るのではなく、その植物があなたの日常にどのように溶け込み、共に成長していくか。私たちはその「物語」を大切にしています。</p>
+                        <div class="signature">Greenery Lab Curator</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        </main>
+
+    <footer>
+        <p>&copy; 2026 Greenery Lab</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
